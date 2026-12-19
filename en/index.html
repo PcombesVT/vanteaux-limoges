@@ -676,6 +676,19 @@
   </div>
 </section>
 
+<!-- ── END-OF-YEAR GREETINGS BANNER (temporary — remove early January 2027) ── -->
+<div id="xmas-greeting" style="background:#5E8C5A;color:#fff;position:relative;padding:16px 48px;">
+  <div style="max-width:900px;margin:0 auto;display:flex;align-items:center;gap:16px;justify-content:center;text-align:left;flex-wrap:wrap;">
+    <span style="flex:0 0 auto;width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.18);display:inline-flex;align-items:center;justify-content:center;font-size:22px;">🎄</span>
+    <div>
+      <div style="font-size:16px;font-weight:700;line-height:1.3;">Season's greetings!</div>
+      <div style="font-size:14px;line-height:1.5;opacity:.95;">The whole Begip team wishes you a wonderful holiday season — we remain available for your housing plans in Limoges.</div>
+    </div>
+  </div>
+  <button type="button" aria-label="Dismiss message" onclick="try{localStorage.setItem('xmasGreeting2026','1')}catch(e){}document.getElementById('xmas-greeting').style.display='none';" style="position:absolute;top:12px;right:14px;background:transparent;border:0;color:#fff;font-size:24px;line-height:1;cursor:pointer;padding:4px 8px;opacity:.9;">&times;</button>
+</div>
+<script>try{if(localStorage.getItem('xmasGreeting2026')==='1'){document.getElementById('xmas-greeting').style.display='none';}}catch(e){}</script>
+
 <!-- ── DÉCOUVRIR ── -->
 <section id="decouvrir">
   <div class="section-inner">
